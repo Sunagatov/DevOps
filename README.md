@@ -10,6 +10,8 @@ Practical setup notes for the infrastructure and CI tools used in a Java deploym
 
 ## Start here
 
+These guides document the original tutorial environment. Verify package repositories, signing keys and supported runtime versions against current vendor documentation before using the installation commands.
+
 Follow the guides in the order that matches the environment you are building:
 
 | Step | Guide | Covers |
@@ -45,13 +47,3 @@ the expected result, and keep screenshots beside the guide they support.
 ## License
 
 See [LICENSE](LICENSE).
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
