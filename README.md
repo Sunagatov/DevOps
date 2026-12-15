@@ -1,12 +1,29 @@
-# DevOps Learning Guides
+<div align="center">
+  <h1>DevOps Learning Guides</h1>
+  <p><strong>🛠️ Set up an EC2 host and connect Jenkins to Git and Maven for a Java build.</strong></p>
+  <p>
+    <a href="AWS%20EC2/EC2_Setup.md">☁️ EC2</a> ·
+    <a href="Docker/Docker_Setup.md">🐳 Docker</a> ·
+    <a href="Jenkins/Jenkins_Setup.md">🔧 Jenkins</a> ·
+    <a href="https://github.com/Sunagatov/Hello">👋 Example</a> ·
+    <a href="https://github.com/Sunagatov/DevOps/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="Jenkins/Jenkins_Setup.md"><img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-6941A5?style=flat-square"></a>
+    <a href="Docker/Docker_Setup.md"><img alt="Docker" src="https://img.shields.io/badge/Docker-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-Practical setup notes for the infrastructure and CI tools used in a Java deployment pipeline.
+## 🗺️ Choose a starting point
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+If you already have a test host, start with the [SSH guide](AWS%20EC2/Connect_to_EC2_via_SSH.md). If Jenkins is running, go straight to [Git checkout](Jenkins/Jenkins_Git_Integration.md) and [Maven integration](Jenkins/Jenkins_Maven_Integration.md).
+
+Use the [Hello application](https://github.com/Sunagatov/Hello) as a small build target. A successful local run returns `Hello World!` from `GET /`. Check that response before troubleshooting the pipeline.
 
 ## Start here
 
